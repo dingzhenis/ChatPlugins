@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Chat Outline Navigator",
+  "version": "0.1.0",
+  "description": "在 ChatGPT、Gemini、Claude 对话页面提取你的问题，支持筛选并快速定位。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://gemini.google.com/*",
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://gemini.google.com/*",
+    "https://claude.ai/*"
+  ]
+}
