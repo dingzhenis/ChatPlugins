@@ -1,0 +1,2 @@
+# ChatPlugins
+筛选gpt和gemini和claude的对话内容，将对话内容放到右侧目录展示
